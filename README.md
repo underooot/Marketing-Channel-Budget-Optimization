@@ -59,6 +59,6 @@ images/                             Chart
 
 Excel (Solver, linear programming)
 
-## Team
+## Contact
 
-Group project for Marketing Analytics, PGDM (Analytics), SOIL School of Business Design. Repository by Utkarsh Suman | [LinkedIn](https://linkedin.com/in/utkarsh372)
+Utkarsh Suman | [LinkedIn](https://linkedin.com/in/utkarsh372)
